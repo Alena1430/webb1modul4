@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka rum - Hotel del Luna</title>
+    <!-- Preconnect for faster Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <!-- Preload CSS (non‑blocking) -->
+    <link rel="preload" href="boka.css" as="style" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="boka.css"></noscript>
+</head>
+
+<body>
+
+<!-- Header + Hamburgarmeny -->
+<header class="header">
+    <div class="container">
+        <h1 class="logo">Hotel del Luna</h1>
+        
+        <nav class="nav">
+        <a href="index.html">Hem</a>
+        <a href="boka.html">Boka</a>
+        <a href="matsedel.html">Matsedel</a>
+        <a href="kontakta.html">Kontakta</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger" aria-label="Öppna meny">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    <!-- Mobilmeny -->
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Hem</a>
+      <a href="boka.html">Boka</a>
+      <a href="matsedel.html">Matsedel</a>
+      <a href="kontakta.html">Kontakta</a>
+    </nav>
+  
+</header>
+
+<main>
+<!-- Boka-sektion: formulär för rumsbokning och val av datum -->
+<section class="booking-section">
+
+    <div class="left-form">
+        <h2>Boka rum</h2>
+        <p>Fyll i formuläret för att boka ett rum.</p>
+
+        <form>
+            <label for="namn">Namn:</label>
+            <input id="namn" type="text" name="namn" required>
+
+            <label for="efternamn">Efternamn:</label>
+            <input id="efternamn" type="text" name="efternamn" required>
+
+            <label for="email">Email:</label>
+            <input id="email" type="email" name="email" required>
+
+            <label for="guests">Antal gäster:</label>
+            <input id="guests" type="number" name="guests" min="1" required>
+
+            <button type="submit" class="btn">Skicka</button>
+        </form>
+    </div>
+
+        <div class="calendar-box">
+            <label for="dateInput">Välj datum:</label>
+            <input type="date" id="dateInput" name="date" required>
+                    
+            <img src="2026-calendar.webp" alt="Kalender"  class="calendar-img" >
+        </div>
+    
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    Storgatan 1, Jönköping | 012-34 56 78 | info@hoteldelluna.se
+</footer>
+
+</body>
+</html>

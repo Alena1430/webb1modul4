@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d0e2f4;
+}
+
+
+/* Header */
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    max-width: 1200px;  
+    margin: 0 auto;      
+    padding: 0 20px;     
+}
+
+.header {
+    background-color: #1c0a0a;
+}
+
+.mobile-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    background-color: #1c0a0a;
+    flex-direction: column;
+    padding: 20px 0;
+    z-index: 99;
+}
+
+/* Hamburger button — accessibility fix */
+#hamburger {
+    width: 48px;          
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;            
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hotel del Luna */
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 54px;
+    color: #5be3ff;
+    font-style: italic;
+}
+
+.nav a {
+    color: white;
+    margin-left: 40px;
+    text-decoration: none;
+    font-size: 28px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Bild/text */
+.hero-image {
+    position: relative;
+}
+
+.buffet-img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 20px;
+    left: 40px;
+    color: rgb(0, 3, 4);
+    text-shadow: 0 2px 6px rgba(171, 243, 249, 0.7);
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+/* Content */
+.content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+}
+
+.left-text h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    
+}
+.left-text h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    
+}
+
+.left-text p {
+    font-size: 20px;
+    line-height: 1.5;   
+    margin-left: 200px;  
+    margin-top: -20px;
+}
+
+/* Meny-knapp */
+.menu .btn {
+    padding: 20px 40px;
+    background-color: #b38b59;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 150px;  
+    margin-top: -200px;
+    
+}
+
+.btn:hover {
+    background-color: #856743;
+}
+
+/* Footer */
+footer {
+    background-color: #1c0a0a;
+    color: #5be3ff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+
+/*media‑query för header*/
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 20px;
+        height: auto;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 32px;
+        margin-bottom: 0;
+        width: auto;
+        text-align: center;
+    }
+
+    .nav a {
+        font-size: 20px;
+        margin: 0 10px;
+    }
+}
+
+/* Surfplattor */
+@media (max-width: 1024px) {
+    .content {
+        padding: 0 30px;
+    }
+
+    .left-text h3 {
+        margin-left: 0;
+    }
+
+    .left-text p {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .menu .btn {
+        margin-left: 0;
+        margin-top: 20px;
+    }
+}
+
+/* Mobiltelefoner */
+@media (max-width: 768px) {
+    .hero-image {
+        position: relative;
+    }
+
+    .buffet-img {
+        height: 300px;          
+    }
+
+    .hero-text {
+        position: absolute;
+        bottom: 15px;
+        left: 20px;
+        right: 20px;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 26px;
+    }
+
+    .content {
+        padding: 0 20px;
+        margin: 30px auto;
+    }
+
+    .left-text h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .left-text h3 {
+        font-size: 24px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .left-text p {
+        font-size: 18px;
+        margin-left: 0;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    .menu .btn {
+        margin-left: 0;
+        margin-top: 30px;
+        width: 100%;
+        max-width: 300px;
+        display: block;
+    }
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+
+    .nav a {
+        margin-left: 12px;
+        font-size: 17px;
+    }
+}
+
+/* Mycket små skärmar */
+@media (max-width: 480px) {
+    .buffet-img {
+        height: 250px;
+    }
+
+    .hero-text h2 {
+        font-size: 24px;
+    }
+
+    .left-text h2 {
+        font-size: 26px;
+    }
+
+    .left-text h3 {
+        font-size: 22px;
+    }
+
+    .left-text p {
+        font-size: 17px;
+    }
+
+    .menu .btn {
+        font-size: 20px;
+        padding: 16px 30px;
+    }
+}
+
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

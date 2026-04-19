@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d0e2f4;
+}
+
+/* Header */
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    max-width: 1200px;   
+    margin: 0 auto;      
+    padding: 0 20px;     
+}
+
+.header {
+    background-color: #1c0a0a;
+}
+
+.mobile-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    background-color: #1c0a0a;
+    flex-direction: column;
+    padding: 20px 0;
+    z-index: 99;
+}
+
+
+/* Hamburger button — accessibility fix */
+#hamburger {
+    width: 48px;          
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;            
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Hotel del Luna */
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 54px;
+    color: #5be3ff;
+    font-style: italic;
+}
+
+.nav a {
+    color: white;
+    margin-left: 40px;
+    text-decoration: none;
+    font-size: 28px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* BOOKING */
+.booking-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+}
+
+.left-form h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.left-form p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;   
+}
+
+label {
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+/* Calendar*/
+.calendar-box {
+    background-color: rgba(0,0,0,0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.calendar-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.calendar-img {
+    width: 100%;
+    border-radius: 10px;
+}
+/* knapp*/
+.btn {
+    background-color: #4fe7e782;
+    color: rgb(0, 0, 0);
+    padding: 20px 42px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 20px;  
+    margin-left: 35%;  
+}
+.btn:hover {
+    background-color: #4bf4b9;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1c0a0a;
+    color: #5be3ff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+}
+
+
+/*media‑query för header*/
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 20px;
+        height: auto;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 32px;
+        margin-bottom: 0;
+        width: auto; 
+    }
+
+    .nav a {
+        font-size: 20px;
+        margin: 0 10px;
+    }
+}
+
+/* Surfplattor och små bärbara datorer */
+@media (max-width: 1024px) {
+    .booking-section {
+        grid-template-columns: 1fr;   
+        gap: 50px;
+        padding: 0 30px;
+    }
+    
+    .btn {
+        margin-left: 0;
+        align-self: center;
+    }
+}
+
+/* Mobiltelefoner */
+@media (max-width: 768px) {
+    .booking-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .left-form h2 {
+        font-size: 28px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    input {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .calendar-box {
+        padding: 15px;
+    }
+
+    .btn {
+        padding: 16px 40px;
+        font-size: 18px;
+        margin: 20px auto 0;
+        display: block;
+        width: fit-content;
+    }
+
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+
+    .nav a {
+        margin-left: 15px;
+        font-size: 17px;
+    }
+}
+
+/* Mycket små skärmar (mobil < 480px) */
+@media (max-width: 480px) {
+    .booking-section {
+        padding: 0 15px;
+        gap: 35px;
+    }
+
+    .hero-left h2, .left-form h2 {
+        font-size: 26px;
+    }
+
+    .nav a {
+        margin-left: 10px;
+        font-size: 16px;
+    }
+
+    .btn {
+        padding: 14px 30px;
+        font-size: 17px;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+

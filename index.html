@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel del Luna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"><!-- ansluta CSS -->
+</head>
+
+<body>
+
+<a href="#main" class="skip-link">Hoppa till huvudinnehåll</a>
+
+<!-- Header + Hamburgarmeny -->
+<header class="header">
+  <div class="container">
+    <h1 class="logo">Hotel del Luna</h1>
+    
+    <nav class="nav">
+      <a href="index.html">Hem</a>
+      <a href="boka.html">Boka</a>
+      <a href="matsedel.html">Matsedel</a>
+      <a href="kontakta.html">Kontakta</a>
+    </nav>
+
+    <!-- Hamburgar -->
+    <button class="hamburger" id="hamburger" aria-label="Öppna meny">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+  </div>
+
+    <!-- Mobilmeny -->
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="index.html">Hem</a>
+      <a href="boka.html">Boka</a>
+      <a href="matsedel.html">Matsedel</a>
+      <a href="kontakta.html">Kontakta</a>
+    </nav>
+  
+</header>
+
+<main id="main" tabindex="-1">
+<!-- Hero-sektion: Välkomsttext och huvudbild -->
+<section class="hero">
+  <div class="hero-left">
+    <h2>Välkommen till Hotel del Luna!</h2>
+    <p>
+      En plats där magi möter komfort.<br>
+      Oavsett om du reser för avkoppling, äventyr eller en romantisk weekend, 
+      strävar vi efter att göra din vistelse oförglömlig. 
+      Hotel del Luna är mer än bara ett hotell - det är en plats där varje ögonblick 
+      känns lite magiskt.
+    </p>
+    <a href="boka.html" class="btn">Boka nu</a> 
+  </div>
+  <div class="hero-right">
+    <img src="123.webp" alt="Hotel at night" class="hero-image">
+  </div>
+</section>
+
+<!-- Om hotellet: information och bilder -->
+<section class="about-section">
+    <div class="about-grid">
+        <div class="left-col">
+            <img src="img2.webp" alt="Garden" class="garden-image" loading="lazy">
+        </div>
+        <div class="right-col">
+            <div class="text-block">
+                <h3>Om hotellet:</h3>
+                <p>
+                    Hotel del Luna erbjuder en unik upplevelse där magi möter komfort.
+                    Här hittar du eleganta rum, fantastisk service och en atmosfär du aldrig glömmer.
+                    Vårt hotell är känt för sin mystiska charm, inspirerad av både historia och fantasi.
+                </p>
+                <p>
+                    Hos oss kan gästerna njuta av moderna bekvämligheter, avkopplande miljöer och 
+                    förstklassiga matupplevelser. Varje rum är designat med omsorg för att skapa en 
+                    harmonisk balans mellan lyx och hemtrevnad.
+                </p>
+            </div>
+            <div>
+                <h3 class="kok">Världens bästa kök!</h3>
+                <img src="buffet.webp" alt="Food" class="food-image" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mat-bottom">
+  <h3>Kolla in vårt kök!</h3>
+  <a href="matsedel.html" class="mat">Matsedel</a>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  Storgatan 1, Jönköping | 012-34 56 78 | info@hoteldelluna.se
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #d0e2f4;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 100;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid #fff;
+}
+
+/* HEADER */
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    max-width: 1200px;  
+    margin: 0 auto;      
+    padding: 0 20px;     
+}
+
+.header {
+    background-color: #1c0a0a;
+}
+
+.mobile-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    background-color: #1c0a0a;
+    flex-direction: column;
+    padding: 20px 0;
+    z-index: 99;
+}
+
+/* Hotel del Luna */
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 54px;
+    color: #5be3ff;
+    font-style: italic;
+}
+
+.nav a {
+    color: white;
+    margin-left: 40px;
+    text-decoration: none;
+    font-size: 28px;
+}
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    width: 100%;
+    min-height: 580px;
+}
+
+.hero-left {
+    padding: 0px 10px 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: -40px;
+    width: 100%;
+    padding-left: 40px;   
+}
+
+.hero-left h2 {
+    font-size: 45px;
+    line-height: 1.05;
+    margin-bottom: 18px;
+}
+
+.hero-left p {
+    font-size: 21px;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+
+/* Boka nu */
+.btn {
+    display: inline-block;
+    background-color: #4f87e782;
+    color: rgb(0, 0, 0);
+    padding: 20px 42px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+    margin-top: 20px;  
+    margin-left: 50%;  
+}
+.btn:hover {
+    background-color: #082767;
+    color: white;
+}
+
+/* Bild */
+.hero-right img {
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    margin-left: -5px;  
+}
+
+/* Om hotellet */
+.about-section {
+    width: 100%;
+    padding: 100px 60px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+    
+}
+
+.left-col img {
+    width: 110%;
+    object-fit: cover;
+    object-position: top; 
+}
+
+.garden-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-top: -200px;   
+    margin-left: -55px;   
+    object-fit: cover;
+    display: block;     
+}
+
+.text-block h3 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    margin-top: -200px;   
+    margin-left: -50px;  
+   
+}
+
+p {
+    font-size: 21px;
+    margin-bottom: 40px;
+    line-height: 1.4;
+}
+
+.kok {
+    font-size: 32px;
+    margin-bottom: 50px;
+    margin-top: 50px;   
+    margin-left: -50px;  
+}
+
+.food-image {
+    width: 90%;
+    height: 50%;
+    object-fit: cover;
+    margin-top: 10px;   
+    margin-left: 50px;  
+    object-fit: cover;
+    display: block;   
+}
+
+/*Matsedel*/
+.mat-bottom {
+    background: #d0e2f4;
+    padding: 0px 40px 60px 40px; 
+    margin-top: -210px;   
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    justify-content: flex-start; 
+    gap: 10px;
+}
+
+.mat-bottom h3 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.mat {
+    display: inline-block;
+    background-color: #4f87e782;
+    color: rgb(0, 0, 0);
+    padding: 20px 42px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.mat:hover {
+    background-color: #082767;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1c0a0a;
+    color: #5be3ff;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    position: relative;
+    z-index: 10;
+}
+
+
+/*media‑query för header*/
+@media (max-width: 600px) {
+    .header {
+        padding: 10px 20px;
+        height: auto; 
+        flex-wrap: wrap; 
+        justify-content: center;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 32px; 
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .nav a {
+        font-size: 20px; 
+        margin: 0 10px;
+    }
+}
+
+
+/* För surfplattor och små bärbara datorer */
+@media (max-width: 1024px) {
+    .hero-left {
+        padding: 100px 50px 60px 50px;
+    }
+    
+    .hero-left h2 {
+        font-size: 42px;
+    }
+}
+
+/* För mobiltelefoner */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;   
+        min-height: auto;
+    }
+
+    .hero-left {
+        padding: 80px 30px 60px 30px;
+        text-align: center;
+    }
+
+    .hero-left h2 {
+        font-size: 38px;
+    }
+
+    .hero-left p {
+        font-size: 18px;
+        max-width: 100%;
+    }
+
+    .btn {
+        display: block !important;
+        margin: 15px auto !important;            
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;   
+        gap: 60px;
+    }
+
+    .left-col img,
+    .food-image {
+        width: 100%;
+    }
+
+    .text-block h3 {
+        font-size: 24px;
+    }
+}
+
+/* För mycket små skärmar (telefoner) */
+@media (max-width: 480px) {
+    .hero-left {
+        padding: 60px 20px 50px 20px;
+    }
+
+    .hero-left h2 {
+        font-size: 34px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .nav a {
+        margin-left: 15px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .mat-bottom {
+        margin-top: 0;       
+        padding: 40px 20px;   
+        align-items: center;  
+        text-align: center;
+    }
+}
+
+/* HAMBURGER MENU */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+}
+
+.hamburger span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s;
+}
+
+/* Mobil-meny */
+.mobile-nav {
+    display: none;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #1c0a0a;
+    flex-direction: column;
+    padding: 20px 0;
+    z-index: 99;
+}
+
+.mobile-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 15px 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Activ */
+.mobile-nav.active {
+    display: flex;
+}
+
+/* När menyn är öppen - kryssa i */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Bara för mobiltelefoner */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        display: none;          
+    }
+}
